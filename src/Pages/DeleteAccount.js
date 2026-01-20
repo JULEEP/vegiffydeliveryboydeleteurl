@@ -13,7 +13,7 @@ const DeleteAccount = () => {
 
     try {
       const response = await axios.post(
-        'http://localhost:5052/api/delivery-boy/deleteaccount',
+        'https://veggifybackend.onrender.com/api/delivery-boy/deleteaccount',
         { email, reason }
       );
       setMessage(response.data.message);
